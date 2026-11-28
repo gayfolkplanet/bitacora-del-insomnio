@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bitacora-del-insomnio-gayfolk
+    runtime: static
+    buildCommand: echo "sitio estático listo"
+    staticPublishPath: .
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bitacora-del-insomnio-gayfolk.onrender.com/sitemap.xml
